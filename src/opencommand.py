@@ -472,7 +472,7 @@ if __name__ == "__main__":
     fg_file = DATA / "fangraphs" / f"fg_pitching_{season}.csv.gz"
     fg_prev_file = DATA / "fangraphs" / f"fg_pitching_{int(season) - 1}.csv.gz"
     fg_next_file = DATA / "fangraphs" / f"fg_pitching_{int(season) + 1}.csv.gz"
-    assert fg_file.exists(), f"the Fangraphs season file ships beside the trees: {fg_file}"
+    assert fg_file.exists(), f"the Fangraphs season file does not ship with the data; export it from Fangraphs to {fg_file}"
 
     targets = pd.read_csv(base / "targets.csv.gz")
     pbp = pd.read_csv(base / "pbp_info.csv.gz")
